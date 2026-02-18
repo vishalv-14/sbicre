@@ -1,0 +1,93 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Credit Card Services</title>
+
+<link rel="stylesheet" href="styles.css">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">CreditCardPro</div>
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">Support</a>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <h1>Manage Your Credit Card Easily</h1>
+    <p>Secure • Fast • Reliable Services</p>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+
+    <div class="card" onclick="openModal('Apply Card to Card')">
+        <i class="fa-solid fa-credit-card"></i>
+        <h3>Apply Card to Card</h3>
+    </div>
+
+    <div class="card" onclick="openModal('Redeem Rewards Points')">
+        <i class="fa-solid fa-gift"></i>
+        <h3>Redeem Rewards</h3>
+    </div>
+
+    <div class="card" onclick="openModal('Limit Increase')">
+        <i class="fa-solid fa-arrow-up"></i>
+        <h3>Limit Increase</h3>
+    </div>
+
+    <div class="card" onclick="openModal('Block Card')">
+        <i class="fa-solid fa-ban"></i>
+        <h3>Block Card</h3>
+    </div>
+
+    <div class="card" onclick="openModal('Card Activation')">
+        <i class="fa-solid fa-bolt"></i>
+        <h3>Card Activation</h3>
+    </div>
+
+    <div class="card" onclick="openModal('Customer Support')">
+        <i class="fa-solid fa-headset"></i>
+        <h3>Customer Support</h3>
+    </div>
+
+</section>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2 id="modalTitle"></h2>
+
+        <form onsubmit="submitForm(event)">
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    © 2026 CreditCardPro | All Rights Reserved
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+

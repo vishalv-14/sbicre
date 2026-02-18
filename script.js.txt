@@ -1,0 +1,14 @@
+function openModal(service) {
+    document.getElementById("modal").style.display = "flex";
+    document.getElementById("modalTitle").innerText = service;
+}
+
+function closeModal() {
+    document.getElementById("modal").style.display = "none";
+}
+
+function submitForm(e) {
+    e.preventDefault();
+    alert("Form Submitted Successfully!");
+    closeModal();
+}
